@@ -1,0 +1,15 @@
+# Python environments
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables (CRITICAL for security)
+.env
+
+# uv specific (optional, but .venv is the main one)
+.python-version
+
+# IDE/System specific
+.vscode/
+.idea/
+.DS_Store
